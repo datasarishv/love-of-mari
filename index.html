@@ -1,0 +1,189 @@
+:::writing{variant="document" id="41827" title="index.html"} <!DOCTYPE html> <html lang="ka"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>FOR MARI</title>
+
+<link rel="stylesheet" href="style.css"> </head>
+
+<body>
+
+<div class="cursor-glow"></div>
+
+<!-- NAVBAR -->
+
+<header> <div class="logo">MARI<span>.</span></div>
+
+<nav> <a href="#home">Home</a> <a href="#story">Our Story</a> <a href="#memories">Memories</a> <a href="#letter">Letter</a> </nav>
+
+<button class="music-btn" onclick="toggleMusic()"> ♫ <span id="musicText">Music</span> </button> </header>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<p class="eyebrow"> A WEBSITE MADE JUST FOR YOU </p>
+
+<h1> For <span>Mari</span> </h1>
+
+<p class="hero-description"> ზოგი ადამიანი უბრალოდ შემოდის ჩვენს ცხოვრებაში. ზოგი კი მოდის და ყველაფერს უფრო ლამაზს ხდის მაგალითად შენ. </p>
+
+<button class="discover-btn" onclick="scrollToStory()"> Discover our story <span>↓</span> </button>
+
+</div>
+
+<div class="scroll-text"> SCROLL TO EXPLORE </div>
+
+</section>
+
+<!-- STORY -->
+
+<section class="story" id="story">
+
+<div class="section-label"> 01 — OUR STORY </div>
+
+<div class="story-grid">
+
+<div class="story-title"> <h2> It was never<br> <i>just a coincidence.</i> </h2> </div>
+
+<div class="story-text">
+
+<p> ალბათ ზუსტად ვერავინ გეტყვის, როგორ და რატომ ხვდება ორი ადამიანი ერთმანეთს. </p>
+
+<p> მაგრამ ერთი რამ ზუსტად ვიცი — შენ ჩემს ცხოვრებაში მოსვლა ერთ-ერთი ყველაზე ლამაზი რამ იყო. </p>
+
+<p class="highlight"> And somehow, every ordinary day became a little less ordinary. </p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- BIG IMAGE -->
+
+<section class="cinematic-image">
+
+<div class="image-overlay">
+
+<p>ONE PERSON.</p>
+
+<h2> A THOUSAND<br> MEMORIES. </h2>
+
+</div>
+
+</section>
+
+<!-- MEMORIES -->
+
+<section class="memories" id="memories">
+
+<div class="section-label"> 02 — MEMORIES </div>
+
+<div class="memories-heading">
+
+<h2> Little moments.<br> <i>Big feelings.</i> </h2>
+
+<p> ყველაზე ლამაზი მოგონებები ყოველთვის ყველაზე ჩვეულებრივი მომენტებიდან იწყება. </p>
+
+</div>
+
+<div class="memory-grid">
+
+<div class="memory-card card-one"> <div> <span>01</span> <h3>The first smile</h3> </div> </div>
+
+<div class="memory-card card-two"> <div> <span>02</span> <h3>That one night</h3> </div> </div>
+
+<div class="memory-card card-three"> <div> <span>03</span> <h3>Just us</h3> </div> </div>
+
+</div>
+
+</section>
+
+<!-- COUNTER -->
+
+<section class="counter-section">
+
+<p>TIME SINCE THIS STORY BEGAN</p>
+
+<div class="counter" id="counter"> 00 : 00 : 00 : 00 </div>
+
+<div class="counter-labels"> <span>DAYS</span> <span>HOURS</span> <span>MINUTES</span> <span>SECONDS</span> </div>
+
+</section>
+
+<!-- LETTER -->
+
+<section class="letter-section" id="letter">
+
+<div class="section-label"> 03 — A LETTER </div>
+
+<div class="letter">
+
+<div class="letter-top"> <span>TO MARI</span> <span>♥</span> </div>
+
+<h2> Dear Mari, </h2>
+
+<p> არ ვიცი ეს საიტი რამდენად შეძლებს იმ ყველაფრის თქმას, რასაც შენ იმსახურებ. </p>
+
+<p> მაგრამ თუ ოდესმე დაგავიწყდება, რამდენად განსაკუთრებული ხარ, მინდა ეს პატარა ადგილი გახსნა და გახსოვდეს: </p>
+
+<p class="big-letter"> შენ ხარ ადამიანი, რომლის გამოც ჩვეულებრივი დღეებიც განსაკუთრებულად მეჩვენება. </p>
+
+<p> მადლობა ყველა იმ პატარა მომენტისთვის, რომელიც შეიძლება შენთვის ჩვეულებრივი იყო, მაგრამ ჩემთვის ძალიან ბევრს ნიშნავდა. </p>
+
+<div class="signature"> Always,<br> <strong>შენი დათუნა</strong> </div>
+
+</div>
+
+</section>
+
+<!-- SURPRISE -->
+
+<section class="surprise-section">
+
+<p class="eyebrow"> ONE LAST THING </p>
+
+<h2> Mari, are you ready<br> for a little surprise? </h2>
+
+<button class="surprise-btn" onclick="openSurprise()"> Open it </button>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="footer-logo"> MARI<span>.</span> </div>
+
+<p> Made with love. Not with a template. </p>
+
+<div class="heart"> ♥ </div>
+
+</footer>
+
+<!-- SURPRISE MODAL -->
+
+<div class="surprise-modal" id="surpriseModal">
+
+<div class="surprise-content">
+
+<button class="close-btn" onclick="closeSurprise()"> × </button>
+
+<div class="big-heart"> ♥ </div>
+
+<p>FOR MARI</p>
+
+<h2> You are<br> <i>my princes</i> </h2>
+ 
+<p class="surprise-text"> და თუ ამ გვერდამდე მოხვედი, იცოდე რომ ეს ყველაფერი მხოლოდ შენთვის გაკეთდა. ❤️ </p>
+
+<button class="again-btn" onclick="createHearts()"> One more time ♥ </button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body> </html> :::
